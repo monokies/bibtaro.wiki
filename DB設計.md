@@ -7,12 +7,15 @@
 |◯|id|INT(13)| |AUTO INCREMENT |ID| |
 | |isbn|INT(13)| | |ISBNコード| |
 | |title|VARCHAR(255)| | |書籍名| |
+| |category|INT(3)| | |カテゴリ| |
 | |author|VARCHAR(255)|◯|"" |著者名| |
 | |editer|VARCHAR(255)|◯|"" |編者名| |
 | |translator|VARCHAR(255)|◯|"" |訳者名| |
 | |publisher|VARCHAR(255)|◯|"" |出版社| |
 | |publishedDate|DATETIME|◯|NULL |出版日| |
 | |edition|VARCHAR(255)|◯|"" |版|「第１刷」とか|
+| |image|VARCHAR(255)|◯|NULL|表紙画像| |
+| |description|VARCHAR(255)|◯|NULL|説明| |
 | |registerTime|DATETIME|◯|NULL|登録日| |
 
 ### BookRentalStatus　(書籍貸出状況)
